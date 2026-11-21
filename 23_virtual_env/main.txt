@@ -1,0 +1,17 @@
+Python venv -m env
+
+
+pip list
+
+pip install --upgrade requests
+
+pip uninstall requests
+
+
+### Generating requirements file:
+pip freez # will show the packages and version
+pip freez > requirements.txt
+
+## install from requirements
+
+pip install -r requirements.txt
