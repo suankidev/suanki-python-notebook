@@ -11,7 +11,7 @@ except Exception as e:
     print(e)
 
 else:
-    print("I am good")
+    print("I am good, ony when try executed")
 
 finally:
     print("Always executed")
