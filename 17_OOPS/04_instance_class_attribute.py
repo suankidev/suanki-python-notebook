@@ -12,6 +12,7 @@ class Employee:
         self.name = name
         self.band = band
         self.company = company
+        self.sub_company = "sub" + company
 
     def get_salary(self) -> int:
         return self.salary

@@ -38,6 +38,8 @@ print(type(regex_pattern))
 result = regex_pattern.findall(string=str1)
 print(result)
 
+re.findall(regex_pattern,str1)
+
 
 
 str2 = "Kelly's luck numbers are 111 212 415"

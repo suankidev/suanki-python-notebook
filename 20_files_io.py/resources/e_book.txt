@@ -1,7 +1,3 @@
 
  John Doe is nice guy. He lives in Nyc and he works with python
  His favourite package is Pandas
-
-hello this is additional information about John Doe
-- His favourite music is lala la land
-- His favourite movie is Mission impossible
